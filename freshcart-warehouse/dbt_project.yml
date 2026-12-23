@@ -1,0 +1,27 @@
+name: 'freshcart_warehouse'
+version: '1.0.0'
+config-version: 2
+
+profile: 'freshcart_warehouse'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  freshcart_warehouse:
+    staging:
+      +materialized: view
+
+    intermediate:
+      +materialized: ephemeral
+
+    marts:
+      +materialized: table
+

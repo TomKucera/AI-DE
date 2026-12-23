@@ -1,0 +1,11 @@
+store_id,store_name,store_type,city,state,country,region,district,square_footage,opened_date,is_active,updated_at
+1,FreshCart SF Downtown,flagship,San Francisco,CA,USA,West,Bay Area,22000,2015-03-15,true,2024-01-01
+2,FreshCart NYC Midtown,flagship,New York,NY,USA,East,Manhattan,18000,2016-07-20,true,2024-01-01
+3,FreshCart Chicago Loop,flagship,Chicago,IL,USA,Midwest,Downtown,20000,2017-02-10,true,2024-01-01
+4,FreshCart LA Beverly,express,Los Angeles,CA,USA,West,Beverly Hills,8000,2018-05-05,true,2024-01-01
+5,FreshCart Seattle Pike,flagship,Seattle,WA,USA,Northwest,Capitol Hill,25000,2016-11-15,true,2024-01-01
+6,FreshCart Austin South,express,Austin,TX,USA,South,South Congress,6500,2019-08-22,true,2024-01-01
+7,FreshCart SF Mission,express,San Francisco,CA,USA,West,Mission District,7500,2020-03-01,true,2024-01-01
+8,FreshCart NYC Brooklyn,express,New York,NY,USA,East,Williamsburg,9000,2021-06-10,true,2024-01-01
+9,FreshCart Chicago Wicker,warehouse,Chicago,IL,USA,Midwest,Wicker Park,55000,2022-09-18,true,2024-01-01
+10,FreshCart LA Warehouse,warehouse,Los Angeles,CA,USA,West,Downtown LA,60000,2023-01-05,false,2024-01-01

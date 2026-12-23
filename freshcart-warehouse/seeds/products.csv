@@ -1,0 +1,31 @@
+product_id,product_name,category,subcategory,price,cost,brand,updated_at
+1,Organic Whole Milk,Grocery,Dairy,5.99,3.59,FreshFarm,2024-01-15
+2,Free Range Eggs,Grocery,Dairy,7.49,4.49,NatureBest,2024-02-01
+3,Sourdough Bread,Grocery,Bakery,6.49,3.89,ArtisanBake,2024-01-20
+4,Chicken Breast,Grocery,Meat,12.99,7.79,FreshMeats,2024-03-05
+5,Salmon Fillet,Grocery,Seafood,18.99,11.39,OceanChoice,2024-02-15
+6,Organic Spinach,Grocery,Produce,4.49,2.69,GreenLeaf,2024-01-10
+7,Cheddar Cheese,Grocery,Dairy,8.99,5.39,DairyPride,2024-02-20
+8,Greek Yogurt,Grocery,Dairy,6.99,4.19,HealthCow,2024-01-25
+9,Almond Butter,Grocery,Pantry,12.49,7.49,NutNative,2024-03-10
+10,Olive Oil,Grocery,Pantry,15.99,9.59,MedGold,2024-02-10
+11,Wireless Headphones,Electronics,Audio,79.99,47.99,SoundWave,2024-01-05
+12,Phone Charger,Electronics,Accessories,24.99,14.99,PowerUp,2024-02-25
+13,USB-C Cable,Electronics,Accessories,14.99,8.99,ConnectPro,2024-01-30
+14,Bluetooth Speaker,Electronics,Audio,59.99,35.99,BeatBox,2024-03-01
+15,Smart Watch Band,Electronics,Wearables,29.99,17.99,FitStyle,2024-02-05
+16,LED Desk Lamp,Electronics,Lighting,39.99,23.99,BrightWork,2024-01-18
+17,Portable Battery,Electronics,Accessories,49.99,29.99,ChargePack,2024-03-15
+18,Webcam,Electronics,Computing,69.99,41.99,VisionClear,2024-02-28
+19,Cotton T-Shirt,Clothing,Tops,24.99,14.99,BasicWear,2024-01-12
+20,Denim Jeans,Clothing,Bottoms,59.99,35.99,DenimCo,2024-02-18
+21,Running Shoes,Clothing,Footwear,89.99,53.99,StridePro,2024-01-22
+22,Yoga Leggings,Clothing,Activewear,44.99,26.99,FlexFit,2024-03-08
+23,Hoodie Sweatshirt,Clothing,Tops,49.99,29.99,CozyWear,2024-02-12
+24,Baseball Cap,Clothing,Accessories,19.99,11.99,CapStyle,2024-01-28
+25,Indoor Planter,Home & Garden,Garden,16.99,10.19,GardenHome,2024-02-22
+26,Scented Candle,Home & Garden,Decor,22.99,13.79,AromaBliss,2024-01-16
+27,Storage Basket,Home & Garden,Organization,18.99,11.39,NeatHome,2024-03-12
+28,Kitchen Knife Set,Home & Garden,Kitchen,79.99,47.99,CutMaster,2024-02-08
+29,Bath Towel Set,Home & Garden,Bathroom,34.99,20.99,SoftTouch,2024-01-08
+30,Throw Blanket,Home & Garden,Bedroom,29.99,17.99,ComfortHome,2024-02-14

@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+profiles.yml
+credentials.json
+service-account*.json
+*.pem
+*.key
+
+# dbt generated files
+target/
+logs/
+dbt_packages/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# dbt local user metadata
+.user.yml

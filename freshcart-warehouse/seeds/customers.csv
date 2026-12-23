@@ -1,0 +1,51 @@
+customer_id,email,first_name,last_name,segment,city,state,country,created_at,updated_at
+1,alice.johnson@email.com,Alice,Johnson,premium,San Francisco,CA,USA,2020-03-15,2024-06-01
+2,bob.smith@email.com,Bob,Smith,standard,New York,NY,USA,2020-05-22,2024-05-15
+3,carol.white@email.com,Carol,White,at_risk,Chicago,IL,USA,2020-07-10,2024-04-20
+4,david.brown@email.com,David,Brown,new,Los Angeles,CA,USA,2021-01-05,2024-07-01
+5,emily.davis@email.com,Emily,Davis,premium,Seattle,WA,USA,2020-02-14,2024-08-10
+6,frank.miller@email.com,Frank,Miller,standard,Austin,TX,USA,2021-03-20,2024-03-15
+7,grace.wilson@email.com,Grace,Wilson,at_risk,San Francisco,CA,USA,2020-08-30,2024-02-28
+8,henry.moore@email.com,Henry,Moore,new,New York,NY,USA,2023-11-01,2024-11-01
+9,iris.taylor@email.com,Iris,Taylor,premium,Chicago,IL,USA,2020-01-20,2024-09-05
+10,jack.anderson@email.com,Jack,Anderson,standard,Los Angeles,CA,USA,2021-06-15,2024-06-20
+11,karen.thomas@email.com,Karen,Thomas,premium,Seattle,WA,USA,2020-04-10,2024-07-15
+12,liam.jackson@email.com,Liam,Jackson,standard,Austin,TX,USA,2021-09-25,2024-05-30
+13,mia.harris@email.com,Mia,Harris,at_risk,San Francisco,CA,USA,2020-11-08,2024-01-15
+14,noah.martin@email.com,Noah,Martin,new,New York,NY,USA,2024-01-10,2024-10-10
+15,olivia.garcia@email.com,Olivia,Garcia,premium,Chicago,IL,USA,2020-06-22,2024-08-25
+16,peter.martinez@email.com,Peter,Martinez,standard,Los Angeles,CA,USA,2021-12-05,2024-04-05
+17,quinn.robinson@email.com,Quinn,Robinson,at_risk,Seattle,WA,USA,2020-09-18,2023-12-20
+18,rachel.clark@email.com,Rachel,Clark,new,Austin,TX,USA,2024-02-20,2024-09-20
+19,sam.rodriguez@email.com,Sam,Rodriguez,premium,San Francisco,CA,USA,2020-03-05,2024-10-01
+20,tina.lewis@email.com,Tina,Lewis,standard,New York,NY,USA,2021-07-14,2024-06-14
+21,um.lee@email.com,Uma,Lee,premium,Chicago,IL,USA,2020-05-30,2024-07-30
+22,victor.walker@email.com,Victor,Walker,standard,Los Angeles,CA,USA,2021-10-10,2024-05-10
+23,wendy.hall@email.com,Wendy,Hall,at_risk,Seattle,WA,USA,2020-12-15,2024-03-15
+24,xavier.allen@email.com,Xavier,Allen,new,Austin,TX,USA,2023-08-05,2024-08-05
+25,yara.young@email.com,Yara,Young,premium,San Francisco,CA,USA,2020-02-25,2024-09-25
+26,zach.hernandez@email.com,Zach,Hernandez,standard,New York,NY,USA,2021-04-18,2024-04-18
+27,amy.king@email.com,Amy,King,at_risk,Chicago,IL,USA,2020-07-20,2024-02-10
+28,brian.wright@email.com,Brian,Wright,new,Los Angeles,CA,USA,2023-05-12,2024-05-12
+29,chloe.lopez@email.com,Chloe,Lopez,premium,Seattle,WA,USA,2020-01-15,2024-08-15
+30,dan.hill@email.com,Dan,Hill,standard,Austin,TX,USA,2021-08-22,2024-07-22
+31,eva.scott@email.com,Eva,Scott,at_risk,San Francisco,CA,USA,2020-10-05,2024-01-05
+32,felix.green@email.com,Felix,Green,new,New York,NY,USA,2023-09-30,2024-09-30
+33,gina.adams@email.com,Gina,Adams,premium,Chicago,IL,USA,2020-04-25,2024-06-25
+34,hank.baker@email.com,Hank,Baker,standard,Los Angeles,CA,USA,2021-11-15,2024-05-15
+35,isla.gonzalez@email.com,Isla,Gonzalez,at_risk,Seattle,WA,USA,2020-08-10,2024-02-20
+36,joel.nelson@email.com,Joel,Nelson,new,Austin,TX,USA,2023-12-20,2024-10-20
+37,kate.carter@email.com,Kate,Carter,premium,San Francisco,CA,USA,2020-03-28,2024-09-01
+38,leo.mitchell@email.com,Leo,Mitchell,standard,New York,NY,USA,2021-05-08,2024-06-08
+39,maya.perez@email.com,Maya,Perez,at_risk,Chicago,IL,USA,2020-09-22,2024-01-22
+40,nate.roberts@email.com,Nate,Roberts,new,Los Angeles,CA,USA,2024-03-10,2024-11-10
+41,ola.turner@email.com,Ola,Turner,premium,Seattle,WA,USA,2020-06-14,2024-08-14
+42,paul.phillips@email.com,Paul,Phillips,standard,Austin,TX,USA,2021-01-28,2024-04-28
+43,rosa.campbell@email.com,Rosa,Campbell,at_risk,San Francisco,CA,USA,2020-11-20,2024-03-20
+44,sean.parker@email.com,Sean,Parker,new,New York,NY,USA,2023-07-15,2024-07-15
+45,tara.evans@email.com,Tara,Evans,premium,Chicago,IL,USA,2020-02-08,2024-07-08
+46,umar.edwards@email.com,Umar,Edwards,standard,Los Angeles,CA,USA,2021-09-05,2024-05-05
+47,vera.collins@email.com,Vera,Collins,at_risk,Seattle,WA,USA,2020-07-30,2024-02-01
+48,will.stewart@email.com,Will,Stewart,new,Austin,TX,USA,2024-04-15,2024-10-15
+49,xena.sanchez@email.com,Xena,Sanchez,premium,San Francisco,CA,USA,2020-01-10,2024-09-10
+50,yuki.morris@email.com,Yuki,Morris,standard,New York,NY,USA,2021-06-20,2024-06-20
